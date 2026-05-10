@@ -13,13 +13,13 @@ importers:
         version: 1.9.3(rollup@4.60.2)
       vite-plugin-zephyr:
         specifier: latest
-        version: 1.0.2(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2))
+        version: 1.1.0(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2))
       zephyr-rspack-plugin:
         specifier: latest
-        version: 1.0.2(@rspack/core@1.7.11)(webpack@5.106.2)
+        version: 1.1.0(@rspack/core@1.7.11)(webpack@5.106.2)
       zephyr-webpack-plugin:
         specifier: latest
-        version: 1.0.2(webpack@5.106.2)
+        version: 1.1.0(webpack@5.106.2)
 
   host:
     dependencies:
@@ -28,19 +28,19 @@ importers:
         version: 0.21.6
       react:
         specifier: ^19.2.0
-        version: 19.2.5
+        version: 19.2.6
       react-dom:
         specifier: ^19.2.0
-        version: 19.2.5(react@19.2.5)
+        version: 19.2.6(react@19.2.6)
     devDependencies:
       '@eslint/js':
         specifier: ^9.39.0
         version: 9.39.4
       '@types/react':
-        specifier: ^19.2.2
+        specifier: 19.2.14
         version: 19.2.14
       '@types/react-dom':
-        specifier: ^19.2.2
+        specifier: 19.2.3
         version: 19.2.3(@types/react@19.2.14)
       '@vitejs/plugin-react':
         specifier: ^5.1.0
@@ -77,19 +77,19 @@ importers:
         version: 0.21.6
       react:
         specifier: ^19.2.0
-        version: 19.2.5
+        version: 19.2.6
       react-dom:
         specifier: ^19.2.0
-        version: 19.2.5(react@19.2.5)
+        version: 19.2.6(react@19.2.6)
     devDependencies:
       '@eslint/js':
         specifier: ^9.39.0
         version: 9.39.4
       '@types/react':
-        specifier: ^19.2.2
+        specifier: 19.2.14
         version: 19.2.14
       '@types/react-dom':
-        specifier: ^19.2.2
+        specifier: 19.2.3
         version: 19.2.3(@types/react@19.2.14)
       '@vitejs/plugin-react':
         specifier: ^5.1.0
@@ -120,10 +120,10 @@ importers:
     dependencies:
       react:
         specifier: ^19.2.0
-        version: 19.2.5
+        version: 19.2.6
       react-dom:
         specifier: ^19.2.0
-        version: 19.2.5(react@19.2.5)
+        version: 19.2.6(react@19.2.6)
     devDependencies:
       '@rspack/cli':
         specifier: ^1.6.0
@@ -135,10 +135,10 @@ importers:
         specifier: ^1.5.2
         version: 1.6.2(react-refresh@0.18.0)
       '@types/react':
-        specifier: ^19.2.2
+        specifier: 19.2.14
         version: 19.2.14
       '@types/react-dom':
-        specifier: ^19.2.2
+        specifier: 19.2.3
         version: 19.2.3(@types/react@19.2.14)
       autoprefixer:
         specifier: ^10.4.21
@@ -166,10 +166,10 @@ importers:
         version: 7.8.3(@babel/core@7.29.0)
       react:
         specifier: ^19.2.0
-        version: 19.2.5
+        version: 19.2.6
       react-dom:
         specifier: ^19.2.0
-        version: 19.2.5(react@19.2.5)
+        version: 19.2.6(react@19.2.6)
     devDependencies:
       '@babel/core':
         specifier: ^7.28.5
@@ -193,10 +193,10 @@ importers:
         specifier: ^2.3.1
         version: 2.4.0(@rspack/core@1.7.11)(typescript@5.9.3)(webpack@5.106.2)
       '@types/react':
-        specifier: ^19.2.2
+        specifier: 19.2.14
         version: 19.2.14
       '@types/react-dom':
-        specifier: ^19.2.2
+        specifier: 19.2.3
         version: 19.2.3(@types/react@19.2.14)
       autoprefixer:
         specifier: ^10.4.21
@@ -3392,17 +3392,17 @@ packages:
     resolution: {integrity: sha512-s4VSOf6yN0rvbRZGxs8Om5CWj6seneMwK3oDb4lWDH0UPhWcxwOWw5+qk24bxq87szX1ydrwylIOp2uG1ojUpA==}
     engines: {node: '>= 0.8'}
 
-  react-dom@19.2.5:
-    resolution: {integrity: sha512-J5bAZz+DXMMwW/wV3xzKke59Af6CHY7G4uYLN1OvBcKEsWOs4pQExj86BBKamxl/Ik5bx9whOrvBlSDfWzgSag==}
+  react-dom@19.2.6:
+    resolution: {integrity: sha512-0prMI+hvBbPjsWnxDLxlCGyM8PN6UuWjEUCYmZhO67xIV9Xasa/r/vDnq+Xyq4Lo27g8QSbO5YzARu0D1Sps3g==}
     peerDependencies:
-      react: ^19.2.5
+      react: ^19.2.6
 
   react-refresh@0.18.0:
     resolution: {integrity: sha512-QgT5//D3jfjJb6Gsjxv0Slpj23ip+HtOpnNgnb2S5zU3CB26G/IDPGoy4RJB42wzFE46DRsstbW6tKHoKbhAxw==}
     engines: {node: '>=0.10.0'}
 
-  react@19.2.5:
-    resolution: {integrity: sha512-llUJLzz1zTUBrskt2pwZgLq59AemifIftw4aB7JxOqf1HY2FDaGDxgwpAPVzHU1kdWabH7FauP4i1oEeer2WCA==}
+  react@19.2.6:
+    resolution: {integrity: sha512-sfWGGfavi0xr8Pg0sVsyHMAOziVYKgPLNrS7ig+ivMNb3wbCBw3KxtflsGBAwD3gYQlE/AEZsTLgToRrSCjb0Q==}
     engines: {node: '>=0.10.0'}
 
   read-cache@1.0.0:
@@ -3848,8 +3848,8 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
-  vite-plugin-zephyr@1.0.2:
-    resolution: {integrity: sha512-TfeLnEu920ZmK7EikuVVsF17gcF0TwVE6Yjk+Vbo+WRv1tAnpV65guAnqrtTtLBVc/rhPs8Pabw2xUYAl6atwA==}
+  vite-plugin-zephyr@1.1.0:
+    resolution: {integrity: sha512-bks/OE0ebHh0Qa/+2/jyX2ieT1ZnKjxpijGSNy2z/ra76kAJVMKntL6CtQ2HtoBDxPyLU6rMo5SO4ZXxXcB3+Q==}
     peerDependencies:
       '@module-federation/vite': ^1.13.2
       rollup: ^4.0.0
@@ -4048,24 +4048,24 @@ packages:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
 
-  zephyr-agent@1.0.2:
-    resolution: {integrity: sha512-bhihXEIN8uAiF0xMH0+9KEbFrM6XRBqyrIGKYJ+A1IFqiRsXVkxiX9HgHnzkamueJVBhHNkgTBB3lgdB7gSu5g==}
+  zephyr-agent@1.1.0:
+    resolution: {integrity: sha512-QuOH3Vw1TW9wFZs98akeRpw0PnNCz7RL4CG91KYl6UNvutUcvN90GKXaarQ11Ra+XsUE6qN0FhIjgKn+cQpz+A==}
 
-  zephyr-edge-contract@1.0.2:
-    resolution: {integrity: sha512-6EZHOYDILQGa3LBSJg6Tz07Gl+2u5S+3Z5AZAITmOi9puEuHF4yhW14rBbg9UfFimMls/q+lMjTK8ia6wswmQQ==}
+  zephyr-edge-contract@1.1.0:
+    resolution: {integrity: sha512-SWvFp+pqbhddc0nj1oU6IoJtzJolzgGzxFuwz6v9aeSyOENSJfOx6Ul2he5+e0/qv+ZoctutxtUK6/761CgQLA==}
 
-  zephyr-rspack-plugin@1.0.2:
-    resolution: {integrity: sha512-X8Rs5YUdt2J1UZ5D3rEVTINtQ+sal5Gh74LEfy5l57sH5j3F/AdvOBsk0Obe0/MZD6hzlUgC98zhjBGCMpr/vA==}
+  zephyr-rspack-plugin@1.1.0:
+    resolution: {integrity: sha512-W6lOgXIeRQxD422QeTQvw5U3uAtAfBV5bLqtWojVtIu+2jUJ8j5UkpcLf8/h8ITJsOBlAr435pZtetDwvSvd5Q==}
     peerDependencies:
       '@rspack/core': ^1.0.0 || ^2.0.0-0
 
-  zephyr-webpack-plugin@1.0.2:
-    resolution: {integrity: sha512-yqW68B86gPRbXUPbkaLDa7/LNh1o2Y9ADT6tRQM3/duyVkUtpAvtUM+lHXsNJ6nEaix1Wdy7Q9NX4Z9EZtKoHA==}
+  zephyr-webpack-plugin@1.1.0:
+    resolution: {integrity: sha512-rizJVSkSdziFSx9wcIh53jeBlErM0pL5A8c1iw17rvil9t2NucXcEVB05AKquRmM/sKTGUNb6i5ZfXQJbM6xmA==}
     peerDependencies:
       webpack: ^5.0.0
 
-  zephyr-xpack-internal@1.0.2:
-    resolution: {integrity: sha512-TMoR2jBC61q3nFiBDHMOSFNvHgMp4Lq+tuA2jP+o/349XTaX0/rnFwA/E5RaY2cum2ToibjgA/WDwRoK9OXK5A==}
+  zephyr-xpack-internal@1.1.0:
+    resolution: {integrity: sha512-aC7f1Ogli3nzaOdEJkP7Mu1OXyY34Bg9Fhxl8rlxNFcavMc6vQKgXyc25ev41Hfq2gSy2OnXIwf6mMZGLlf2/Q==}
 
   zod-validation-error@4.0.2:
     resolution: {integrity: sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ==}
@@ -6062,7 +6062,7 @@ snapshots:
       postcss: 8.5.12
       postcss-value-parser: 4.2.0
 
-  axios-retry@4.5.0(axios@1.15.2(debug@4.4.3)):
+  axios-retry@4.5.0(axios@1.15.2):
     dependencies:
       axios: 1.15.2(debug@4.4.3)
       is-retry-allowed: 2.2.0
@@ -7477,14 +7477,14 @@ snapshots:
       iconv-lite: 0.4.24
       unpipe: 1.0.0
 
-  react-dom@19.2.5(react@19.2.5):
+  react-dom@19.2.6(react@19.2.6):
     dependencies:
-      react: 19.2.5
+      react: 19.2.6
       scheduler: 0.27.0
 
   react-refresh@0.18.0: {}
 
-  react@19.2.5: {}
+  react@19.2.6: {}
 
   read-cache@1.0.0:
     dependencies:
@@ -7984,7 +7984,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite-plugin-zephyr@1.0.2(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)):
+  vite-plugin-zephyr@1.1.0(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)):
     dependencies:
       acorn: 8.16.0
       acorn-walk: 8.3.5
@@ -7992,7 +7992,7 @@ snapshots:
       rollup: 4.60.2
       tslib: 2.8.1
       vite: 7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)
-      zephyr-agent: 1.0.2
+      zephyr-agent: 1.1.0
     optionalDependencies:
       '@module-federation/vite': 1.9.3(rollup@4.60.2)
     transitivePeerDependencies:
@@ -8225,11 +8225,11 @@ snapshots:
 
   yocto-queue@0.1.0: {}
 
-  zephyr-agent@1.0.2:
+  zephyr-agent@1.1.0:
     dependencies:
       '@toon-format/toon': 0.9.0
       axios: 1.15.2(debug@4.4.3)
-      axios-retry: 4.5.0(axios@1.15.2(debug@4.4.3))
+      axios-retry: 4.5.0(axios@1.15.2)
       debug: 4.4.3
       eventsource: 4.1.0
       git-url-parse: 15.0.0
@@ -8240,39 +8240,39 @@ snapshots:
       open: 10.2.0
       proper-lockfile: 4.1.2
       tslib: 2.8.1
-      zephyr-edge-contract: 1.0.2
+      zephyr-edge-contract: 1.1.0
     transitivePeerDependencies:
       - supports-color
 
-  zephyr-edge-contract@1.0.2:
+  zephyr-edge-contract@1.1.0:
     dependencies:
       tslib: 2.8.1
 
-  zephyr-rspack-plugin@1.0.2(@rspack/core@1.7.11)(webpack@5.106.2):
+  zephyr-rspack-plugin@1.1.0(@rspack/core@1.7.11)(webpack@5.106.2):
     dependencies:
       '@rspack/core': 1.7.11
       tslib: 2.8.1
-      zephyr-agent: 1.0.2
-      zephyr-xpack-internal: 1.0.2(webpack@5.106.2)
+      zephyr-agent: 1.1.0
+      zephyr-xpack-internal: 1.1.0(webpack@5.106.2)
     transitivePeerDependencies:
       - supports-color
       - webpack
 
-  zephyr-webpack-plugin@1.0.2(webpack@5.106.2):
+  zephyr-webpack-plugin@1.1.0(webpack@5.106.2):
     dependencies:
       tslib: 2.8.1
       webpack: 5.106.2(webpack-cli@6.0.1)
-      zephyr-agent: 1.0.2
-      zephyr-xpack-internal: 1.0.2(webpack@5.106.2)
+      zephyr-agent: 1.1.0
+      zephyr-xpack-internal: 1.1.0(webpack@5.106.2)
     transitivePeerDependencies:
       - supports-color
 
-  zephyr-xpack-internal@1.0.2(webpack@5.106.2):
+  zephyr-xpack-internal@1.1.0(webpack@5.106.2):
     dependencies:
       '@module-federation/automatic-vendor-federation': 1.2.1(webpack@5.106.2)
       tslib: 2.8.1
-      zephyr-agent: 1.0.2
-      zephyr-edge-contract: 1.0.2
+      zephyr-agent: 1.1.0
+      zephyr-edge-contract: 1.1.0
     transitivePeerDependencies:
       - supports-color
       - webpack
