@@ -13,13 +13,13 @@ importers:
         version: 1.9.3(rollup@4.60.2)
       vite-plugin-zephyr:
         specifier: latest
-        version: 1.0.2(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2))
+        version: 1.1.0(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2))
       zephyr-rspack-plugin:
         specifier: latest
-        version: 1.0.2(@rspack/core@1.7.11)(webpack@5.106.2)
+        version: 1.1.0(@rspack/core@1.7.11)(webpack@5.106.2)
       zephyr-webpack-plugin:
         specifier: latest
-        version: 1.0.2(webpack@5.106.2)
+        version: 1.1.0(webpack@5.106.2)
 
   host:
     dependencies:
@@ -34,7 +34,7 @@ importers:
         version: 19.2.5(react@19.2.5)
     devDependencies:
       '@eslint/js':
-        specifier: ^9.39.0
+        specifier: 9.39.4
         version: 9.39.4
       '@types/react':
         specifier: ^19.2.2
@@ -43,31 +43,31 @@ importers:
         specifier: ^19.2.2
         version: 19.2.3(@types/react@19.2.14)
       '@vitejs/plugin-react':
-        specifier: ^5.1.0
+        specifier: 5.2.0
         version: 5.2.0(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2))
       cross-env:
-        specifier: ^10.1.0
+        specifier: 10.1.0
         version: 10.1.0
       eslint:
-        specifier: ^9.39.0
+        specifier: 9.39.4
         version: 9.39.4(jiti@2.6.1)
       eslint-plugin-react-hooks:
-        specifier: ^7.0.1
+        specifier: 7.1.1
         version: 7.1.1(eslint@9.39.4(jiti@2.6.1))
       eslint-plugin-react-refresh:
-        specifier: ^0.4.24
+        specifier: 0.4.26
         version: 0.4.26(eslint@9.39.4(jiti@2.6.1))
       globals:
-        specifier: ^16.5.0
+        specifier: 16.5.0
         version: 16.5.0
       typescript:
-        specifier: ^5.9.3
+        specifier: 5.9.3
         version: 5.9.3
       typescript-eslint:
-        specifier: ^8.46.2
+        specifier: 8.59.1
         version: 8.59.1(eslint@9.39.4(jiti@2.6.1))(typescript@5.9.3)
       vite:
-        specifier: ^7.1.12
+        specifier: 7.3.2
         version: 7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)
 
   remote:
@@ -83,7 +83,7 @@ importers:
         version: 19.2.5(react@19.2.5)
     devDependencies:
       '@eslint/js':
-        specifier: ^9.39.0
+        specifier: 9.39.4
         version: 9.39.4
       '@types/react':
         specifier: ^19.2.2
@@ -92,28 +92,28 @@ importers:
         specifier: ^19.2.2
         version: 19.2.3(@types/react@19.2.14)
       '@vitejs/plugin-react':
-        specifier: ^5.1.0
+        specifier: 5.2.0
         version: 5.2.0(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2))
       eslint:
-        specifier: ^9.39.0
+        specifier: 9.39.4
         version: 9.39.4(jiti@2.6.1)
       eslint-plugin-react-hooks:
-        specifier: ^7.0.1
+        specifier: 7.1.1
         version: 7.1.1(eslint@9.39.4(jiti@2.6.1))
       eslint-plugin-react-refresh:
-        specifier: ^0.4.24
+        specifier: 0.4.26
         version: 0.4.26(eslint@9.39.4(jiti@2.6.1))
       globals:
-        specifier: ^16.5.0
+        specifier: 16.5.0
         version: 16.5.0
       typescript:
-        specifier: ^5.9.3
+        specifier: 5.9.3
         version: 5.9.3
       typescript-eslint:
-        specifier: ^8.46.2
+        specifier: 8.59.1
         version: 8.59.1(eslint@9.39.4(jiti@2.6.1))(typescript@5.9.3)
       vite:
-        specifier: ^7.1.12
+        specifier: 7.3.2
         version: 7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)
 
   rspack:
@@ -126,13 +126,13 @@ importers:
         version: 19.2.5(react@19.2.5)
     devDependencies:
       '@rspack/cli':
-        specifier: ^1.6.0
+        specifier: 1.7.11
         version: 1.7.11(@rspack/core@1.7.11)(@types/express@4.17.25)(webpack@5.106.2)
       '@rspack/core':
-        specifier: ^1.6.0
+        specifier: 1.7.11
         version: 1.7.11
       '@rspack/plugin-react-refresh':
-        specifier: ^1.5.2
+        specifier: 1.6.2
         version: 1.6.2(react-refresh@0.18.0)
       '@types/react':
         specifier: ^19.2.2
@@ -141,22 +141,22 @@ importers:
         specifier: ^19.2.2
         version: 19.2.3(@types/react@19.2.14)
       autoprefixer:
-        specifier: ^10.4.21
+        specifier: 10.5.0
         version: 10.5.0(postcss@8.5.12)
       cross-env:
-        specifier: ^10.1.0
+        specifier: 10.1.0
         version: 10.1.0
       postcss:
-        specifier: ^8.5.6
+        specifier: 8.5.12
         version: 8.5.12
       postcss-loader:
-        specifier: ^8.2.0
+        specifier: 8.2.1
         version: 8.2.1(@rspack/core@1.7.11)(postcss@8.5.12)(typescript@5.9.3)(webpack@5.106.2)
       react-refresh:
-        specifier: ^0.18.0
+        specifier: 0.18.0
         version: 0.18.0
       tailwindcss:
-        specifier: ^3.4.17
+        specifier: 3.4.19
         version: 3.4.19
 
   webpack:
@@ -172,25 +172,25 @@ importers:
         version: 19.2.5(react@19.2.5)
     devDependencies:
       '@babel/core':
-        specifier: ^7.28.5
+        specifier: 7.29.0
         version: 7.29.0
       '@babel/plugin-transform-runtime':
-        specifier: ^7.28.5
+        specifier: 7.29.0
         version: 7.29.0(@babel/core@7.29.0)
       '@babel/preset-env':
-        specifier: ^7.28.5
+        specifier: 7.29.2
         version: 7.29.2(@babel/core@7.29.0)
       '@babel/preset-react':
-        specifier: ^7.28.5
+        specifier: 7.28.5
         version: 7.28.5(@babel/core@7.29.0)
       '@babel/preset-typescript':
-        specifier: ^7.28.5
+        specifier: 7.28.5
         version: 7.28.5(@babel/core@7.29.0)
       '@babel/runtime':
         specifier: 7.28.4
         version: 7.28.4
       '@module-federation/enhanced':
-        specifier: ^2.3.1
+        specifier: 2.4.0
         version: 2.4.0(@rspack/core@1.7.11)(typescript@5.9.3)(webpack@5.106.2)
       '@types/react':
         specifier: ^19.2.2
@@ -199,43 +199,43 @@ importers:
         specifier: ^19.2.2
         version: 19.2.3(@types/react@19.2.14)
       autoprefixer:
-        specifier: ^10.4.21
+        specifier: 10.5.0
         version: 10.5.0(postcss@8.5.12)
       babel-loader:
-        specifier: ^10.0.0
+        specifier: 10.1.1
         version: 10.1.1(@babel/core@7.29.0)(@rspack/core@1.7.11)(webpack@5.106.2)
       css-loader:
-        specifier: ^7.1.2
+        specifier: 7.1.4
         version: 7.1.4(@rspack/core@1.7.11)(webpack@5.106.2)
       dotenv-webpack:
-        specifier: ^8.1.1
+        specifier: 8.1.1
         version: 8.1.1(webpack@5.106.2)
       html-webpack-plugin:
-        specifier: ^5.6.4
+        specifier: 5.6.7
         version: 5.6.7(@rspack/core@1.7.11)(webpack@5.106.2)
       postcss:
-        specifier: ^8.5.6
+        specifier: 8.5.12
         version: 8.5.12
       postcss-loader:
-        specifier: ^8.2.0
+        specifier: 8.2.1
         version: 8.2.1(@rspack/core@1.7.11)(postcss@8.5.12)(typescript@5.9.3)(webpack@5.106.2)
       style-loader:
-        specifier: ^4.0.0
+        specifier: 4.0.0
         version: 4.0.0(webpack@5.106.2)
       tailwindcss:
-        specifier: ^3.4.17
+        specifier: 3.4.19
         version: 3.4.19
       typescript:
-        specifier: ^5.9.3
+        specifier: 5.9.3
         version: 5.9.3
       webpack:
-        specifier: ^5.102.1
+        specifier: 5.106.2
         version: 5.106.2(webpack-cli@6.0.1)
       webpack-cli:
-        specifier: ^6.0.1
+        specifier: 6.0.1
         version: 6.0.1(webpack-dev-server@5.2.3)(webpack@5.106.2)
       webpack-dev-server:
-        specifier: ^5.2.2
+        specifier: 5.2.3
         version: 5.2.3(tslib@2.8.1)(webpack-cli@6.0.1)(webpack@5.106.2)
 
 packages:
@@ -3848,8 +3848,8 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
-  vite-plugin-zephyr@1.0.2:
-    resolution: {integrity: sha512-TfeLnEu920ZmK7EikuVVsF17gcF0TwVE6Yjk+Vbo+WRv1tAnpV65guAnqrtTtLBVc/rhPs8Pabw2xUYAl6atwA==}
+  vite-plugin-zephyr@1.1.0:
+    resolution: {integrity: sha512-bks/OE0ebHh0Qa/+2/jyX2ieT1ZnKjxpijGSNy2z/ra76kAJVMKntL6CtQ2HtoBDxPyLU6rMo5SO4ZXxXcB3+Q==}
     peerDependencies:
       '@module-federation/vite': ^1.13.2
       rollup: ^4.0.0
@@ -4048,24 +4048,24 @@ packages:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
 
-  zephyr-agent@1.0.2:
-    resolution: {integrity: sha512-bhihXEIN8uAiF0xMH0+9KEbFrM6XRBqyrIGKYJ+A1IFqiRsXVkxiX9HgHnzkamueJVBhHNkgTBB3lgdB7gSu5g==}
+  zephyr-agent@1.1.0:
+    resolution: {integrity: sha512-QuOH3Vw1TW9wFZs98akeRpw0PnNCz7RL4CG91KYl6UNvutUcvN90GKXaarQ11Ra+XsUE6qN0FhIjgKn+cQpz+A==}
 
-  zephyr-edge-contract@1.0.2:
-    resolution: {integrity: sha512-6EZHOYDILQGa3LBSJg6Tz07Gl+2u5S+3Z5AZAITmOi9puEuHF4yhW14rBbg9UfFimMls/q+lMjTK8ia6wswmQQ==}
+  zephyr-edge-contract@1.1.0:
+    resolution: {integrity: sha512-SWvFp+pqbhddc0nj1oU6IoJtzJolzgGzxFuwz6v9aeSyOENSJfOx6Ul2he5+e0/qv+ZoctutxtUK6/761CgQLA==}
 
-  zephyr-rspack-plugin@1.0.2:
-    resolution: {integrity: sha512-X8Rs5YUdt2J1UZ5D3rEVTINtQ+sal5Gh74LEfy5l57sH5j3F/AdvOBsk0Obe0/MZD6hzlUgC98zhjBGCMpr/vA==}
+  zephyr-rspack-plugin@1.1.0:
+    resolution: {integrity: sha512-W6lOgXIeRQxD422QeTQvw5U3uAtAfBV5bLqtWojVtIu+2jUJ8j5UkpcLf8/h8ITJsOBlAr435pZtetDwvSvd5Q==}
     peerDependencies:
       '@rspack/core': ^1.0.0 || ^2.0.0-0
 
-  zephyr-webpack-plugin@1.0.2:
-    resolution: {integrity: sha512-yqW68B86gPRbXUPbkaLDa7/LNh1o2Y9ADT6tRQM3/duyVkUtpAvtUM+lHXsNJ6nEaix1Wdy7Q9NX4Z9EZtKoHA==}
+  zephyr-webpack-plugin@1.1.0:
+    resolution: {integrity: sha512-rizJVSkSdziFSx9wcIh53jeBlErM0pL5A8c1iw17rvil9t2NucXcEVB05AKquRmM/sKTGUNb6i5ZfXQJbM6xmA==}
     peerDependencies:
       webpack: ^5.0.0
 
-  zephyr-xpack-internal@1.0.2:
-    resolution: {integrity: sha512-TMoR2jBC61q3nFiBDHMOSFNvHgMp4Lq+tuA2jP+o/349XTaX0/rnFwA/E5RaY2cum2ToibjgA/WDwRoK9OXK5A==}
+  zephyr-xpack-internal@1.1.0:
+    resolution: {integrity: sha512-aC7f1Ogli3nzaOdEJkP7Mu1OXyY34Bg9Fhxl8rlxNFcavMc6vQKgXyc25ev41Hfq2gSy2OnXIwf6mMZGLlf2/Q==}
 
   zod-validation-error@4.0.2:
     resolution: {integrity: sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ==}
@@ -7984,7 +7984,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite-plugin-zephyr@1.0.2(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)):
+  vite-plugin-zephyr@1.1.0(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)):
     dependencies:
       acorn: 8.16.0
       acorn-walk: 8.3.5
@@ -7992,7 +7992,7 @@ snapshots:
       rollup: 4.60.2
       tslib: 2.8.1
       vite: 7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)
-      zephyr-agent: 1.0.2
+      zephyr-agent: 1.1.0
     optionalDependencies:
       '@module-federation/vite': 1.9.3(rollup@4.60.2)
     transitivePeerDependencies:
@@ -8225,7 +8225,7 @@ snapshots:
 
   yocto-queue@0.1.0: {}
 
-  zephyr-agent@1.0.2:
+  zephyr-agent@1.1.0:
     dependencies:
       '@toon-format/toon': 0.9.0
       axios: 1.15.2(debug@4.4.3)
@@ -8240,39 +8240,39 @@ snapshots:
       open: 10.2.0
       proper-lockfile: 4.1.2
       tslib: 2.8.1
-      zephyr-edge-contract: 1.0.2
+      zephyr-edge-contract: 1.1.0
     transitivePeerDependencies:
       - supports-color
 
-  zephyr-edge-contract@1.0.2:
+  zephyr-edge-contract@1.1.0:
     dependencies:
       tslib: 2.8.1
 
-  zephyr-rspack-plugin@1.0.2(@rspack/core@1.7.11)(webpack@5.106.2):
+  zephyr-rspack-plugin@1.1.0(@rspack/core@1.7.11)(webpack@5.106.2):
     dependencies:
       '@rspack/core': 1.7.11
       tslib: 2.8.1
-      zephyr-agent: 1.0.2
-      zephyr-xpack-internal: 1.0.2(webpack@5.106.2)
+      zephyr-agent: 1.1.0
+      zephyr-xpack-internal: 1.1.0(webpack@5.106.2)
     transitivePeerDependencies:
       - supports-color
       - webpack
 
-  zephyr-webpack-plugin@1.0.2(webpack@5.106.2):
+  zephyr-webpack-plugin@1.1.0(webpack@5.106.2):
     dependencies:
       tslib: 2.8.1
       webpack: 5.106.2(webpack-cli@6.0.1)
-      zephyr-agent: 1.0.2
-      zephyr-xpack-internal: 1.0.2(webpack@5.106.2)
+      zephyr-agent: 1.1.0
+      zephyr-xpack-internal: 1.1.0(webpack@5.106.2)
     transitivePeerDependencies:
       - supports-color
 
-  zephyr-xpack-internal@1.0.2(webpack@5.106.2):
+  zephyr-xpack-internal@1.1.0(webpack@5.106.2):
     dependencies:
       '@module-federation/automatic-vendor-federation': 1.2.1(webpack@5.106.2)
       tslib: 2.8.1
-      zephyr-agent: 1.0.2
-      zephyr-edge-contract: 1.0.2
+      zephyr-agent: 1.1.0
+      zephyr-edge-contract: 1.1.0
     transitivePeerDependencies:
       - supports-color
       - webpack
