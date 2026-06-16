@@ -13,13 +13,13 @@ importers:
         version: 1.9.3(rollup@4.60.2)
       vite-plugin-zephyr:
         specifier: latest
-        version: 1.0.2(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2))
+        version: 1.1.1(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2))
       zephyr-rspack-plugin:
         specifier: latest
-        version: 1.0.2(@rspack/core@1.7.11)(webpack@5.106.2)
+        version: 1.1.1(@rspack/core@1.7.11)(webpack@5.106.2)
       zephyr-webpack-plugin:
         specifier: latest
-        version: 1.0.2(webpack@5.106.2)
+        version: 1.1.1(webpack@5.106.2)
 
   host:
     dependencies:
@@ -1879,6 +1879,10 @@ packages:
     resolution: {integrity: sha512-x0HvcHqVJNTPk/Bw8JbLWlWoo6Wwnsug0fnYYro1HBrjxZ3G7/AZk7Ahv8JwDe1uIcz8eBqvu86FuF1POiG7vQ==}
     engines: {node: '>=6.0'}
 
+  agent-base@6.0.2:
+    resolution: {integrity: sha512-RZNwNclF7+MS/8bDg70amg32dyeZGZxiDuQmZxKLAlQjr3jGyLx+4Kkk58UO7D2QdgFIQCovuSuZESne6RG6XQ==}
+    engines: {node: '>= 6.0.0'}
+
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
@@ -1954,8 +1958,8 @@ packages:
     peerDependencies:
       axios: 0.x || 1.x
 
-  axios@1.15.2:
-    resolution: {integrity: sha512-wLrXxPtcrPTsNlJmKjkPnNPK2Ihe0hn0wGSaTEiHRPxwjvJwT3hKmXF4dpqxmPO9SoNb2FsYXj/xEo0gHN+D5A==}
+  axios@1.18.0:
+    resolution: {integrity: sha512-E32NzpYKp++W7XRe52rHiXV2ehxmh3wbdgO7MHeFM+vqxLBYHzt0ElkiImtOBxtOmyp0yoC8C6uESVV84Y2/hw==}
 
   babel-loader@10.1.1:
     resolution: {integrity: sha512-JwKSzk2kjIe7mgPK+/lyZ2QAaJcpahNAdM+hgR2HI8D0OJVkdj8Rl6J3kaLYki9pwF7P2iWnD8qVv80Lq1ABtg==}
@@ -2370,8 +2374,8 @@ packages:
   es-module-lexer@2.1.0:
     resolution: {integrity: sha512-n27zTYMjYu1aj4MjCWzSP7G9r75utsaoc8m61weK+W8JMBGGQybd43GstCXZ3WNmSFtGT9wi59qQTW6mhTR5LQ==}
 
-  es-object-atoms@1.1.1:
-    resolution: {integrity: sha512-FGgH2h8zKNim9ljj7dankFPcICIK9Cp5bm+c2gQSYePhpaG5+esrLODihIorn+Pe6FGJzWhXQotPv73jTaldXA==}
+  es-object-atoms@1.1.2:
+    resolution: {integrity: sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw==}
     engines: {node: '>= 0.4'}
 
   es-set-tostringtag@2.1.0:
@@ -2473,8 +2477,8 @@ packages:
     resolution: {integrity: sha512-mQw+2fkQbALzQ7V0MY0IqdnXNOeTtP4r0lN9z7AAawCXgqea7bDii20AYrIBrFd/Hx0M2Ocz6S111CaFkUcb0Q==}
     engines: {node: '>=0.8.x'}
 
-  eventsource-parser@3.0.8:
-    resolution: {integrity: sha512-70QWGkr4snxr0OXLRWsFLeRBIRPuQOvt4s8QYjmUlmlkyTZkRqS7EDVRZtzU3TiyDbXSzaOeF0XUKy8PchzukQ==}
+  eventsource-parser@3.1.0:
+    resolution: {integrity: sha512-kJezFj9YFAMLeORyi7aCLxLbD5/qWMQnoMVlVPyHIll7lgRJCc3JVln9Vgl9nwQi0YkMnhdGTMNn7CkRRAptMg==}
     engines: {node: '>=18.0.0'}
 
   eventsource@4.1.0:
@@ -2580,8 +2584,8 @@ packages:
       debug:
         optional: true
 
-  form-data@4.0.5:
-    resolution: {integrity: sha512-8RipRLol37bNs2bhoV67fiTEvdTrbMUYcFTiy3+wuuOnUog2QBHCZWXDRijWQfAkhBj2Uf5UnVaiWwA5vdd82w==}
+  form-data@4.0.6:
+    resolution: {integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==}
     engines: {node: '>= 6'}
 
   forwarded@0.2.0:
@@ -2684,6 +2688,10 @@ packages:
     resolution: {integrity: sha512-ej4AhfhfL2Q2zpMmLo7U1Uv9+PyhIZpgQLGT1F9miIGmiCJIoCgSmczFdrc97mWT4kVY72KA+WnnhJ5pghSvSg==}
     engines: {node: '>= 0.4'}
 
+  hasown@2.0.4:
+    resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
+    engines: {node: '>= 0.4'}
+
   he@1.2.0:
     resolution: {integrity: sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==}
     hasBin: true
@@ -2750,6 +2758,10 @@ packages:
   http-proxy@1.18.1:
     resolution: {integrity: sha512-7mz/721AbnJwIVbnaSv1Cz3Am0ZLT/UBwkC92VlxhXv/k/BBQfM2fXElQNC27BVGr0uwUpplYPQM9LnaBMR5NQ==}
     engines: {node: '>=8.0.0'}
+
+  https-proxy-agent@5.0.1:
+    resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
+    engines: {node: '>= 6'}
 
   https-proxy-agent@7.0.6:
     resolution: {integrity: sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==}
@@ -3848,8 +3860,8 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
-  vite-plugin-zephyr@1.0.2:
-    resolution: {integrity: sha512-TfeLnEu920ZmK7EikuVVsF17gcF0TwVE6Yjk+Vbo+WRv1tAnpV65guAnqrtTtLBVc/rhPs8Pabw2xUYAl6atwA==}
+  vite-plugin-zephyr@1.1.1:
+    resolution: {integrity: sha512-2ZDCbFdI3DMFSm/0rU8k0V61dDYGT3OXC5w+nssZb5Wk+oT0ngE1/QjnMWfpY37nP9DRfAeNkekDOgsH86gUcg==}
     peerDependencies:
       '@module-federation/vite': ^1.13.2
       rollup: ^4.0.0
@@ -4048,24 +4060,24 @@ packages:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
 
-  zephyr-agent@1.0.2:
-    resolution: {integrity: sha512-bhihXEIN8uAiF0xMH0+9KEbFrM6XRBqyrIGKYJ+A1IFqiRsXVkxiX9HgHnzkamueJVBhHNkgTBB3lgdB7gSu5g==}
+  zephyr-agent@1.1.1:
+    resolution: {integrity: sha512-EnWAhkEB56T/c/A+aZbKC6fTOtLzr3i963kZ6rUFpAwGQpHr1dmQyY/uGRTThC+om8YRpoFaN5WV/z5dRpF+fg==}
 
-  zephyr-edge-contract@1.0.2:
-    resolution: {integrity: sha512-6EZHOYDILQGa3LBSJg6Tz07Gl+2u5S+3Z5AZAITmOi9puEuHF4yhW14rBbg9UfFimMls/q+lMjTK8ia6wswmQQ==}
+  zephyr-edge-contract@1.1.1:
+    resolution: {integrity: sha512-1t3lHsNWnMCBw1f1V6pHquVYf9k4GxO76gdS9gH+HVPpQk46FK7PZ154vr7Ewa305BhFb2SZB2tkRspNq7EjNg==}
 
-  zephyr-rspack-plugin@1.0.2:
-    resolution: {integrity: sha512-X8Rs5YUdt2J1UZ5D3rEVTINtQ+sal5Gh74LEfy5l57sH5j3F/AdvOBsk0Obe0/MZD6hzlUgC98zhjBGCMpr/vA==}
+  zephyr-rspack-plugin@1.1.1:
+    resolution: {integrity: sha512-1qogIS/k23+ivl8CFrzicqiTe6B4jClt9473Qwu+kEuJVh89bqOH2UL3XTQv/9Y2MXY+E3Gp9OpalmF+GQ4KUA==}
     peerDependencies:
       '@rspack/core': ^1.0.0 || ^2.0.0-0
 
-  zephyr-webpack-plugin@1.0.2:
-    resolution: {integrity: sha512-yqW68B86gPRbXUPbkaLDa7/LNh1o2Y9ADT6tRQM3/duyVkUtpAvtUM+lHXsNJ6nEaix1Wdy7Q9NX4Z9EZtKoHA==}
+  zephyr-webpack-plugin@1.1.1:
+    resolution: {integrity: sha512-zBuaIyOD19z1+OiqhCC77BBxOWFrcXbP4Ay8zs0ZQCxqKlOirSq+XUDJ6/ESsPr5c/w99IRchO50VT3foMrvHQ==}
     peerDependencies:
       webpack: ^5.0.0
 
-  zephyr-xpack-internal@1.0.2:
-    resolution: {integrity: sha512-TMoR2jBC61q3nFiBDHMOSFNvHgMp4Lq+tuA2jP+o/349XTaX0/rnFwA/E5RaY2cum2ToibjgA/WDwRoK9OXK5A==}
+  zephyr-xpack-internal@1.1.1:
+    resolution: {integrity: sha512-AMMiYj+cD/wFpi5sG/EDlOmhFtHR2oEniW/BqvrOcBkMoTFp0OhnihNdCxt9PUBWza5wOS/c7dUxuuvK0q8c4A==}
 
   zod-validation-error@4.0.2:
     resolution: {integrity: sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ==}
@@ -5997,6 +6009,12 @@ snapshots:
 
   adm-zip@0.5.10: {}
 
+  agent-base@6.0.2:
+    dependencies:
+      debug: 4.4.3
+    transitivePeerDependencies:
+      - supports-color
+
   agent-base@7.1.4: {}
 
   ajv-formats@2.1.1(ajv@8.20.0):
@@ -6062,18 +6080,20 @@ snapshots:
       postcss: 8.5.12
       postcss-value-parser: 4.2.0
 
-  axios-retry@4.5.0(axios@1.15.2(debug@4.4.3)):
+  axios-retry@4.5.0(axios@1.18.0(debug@4.4.3)):
     dependencies:
-      axios: 1.15.2(debug@4.4.3)
+      axios: 1.18.0(debug@4.4.3)
       is-retry-allowed: 2.2.0
 
-  axios@1.15.2(debug@4.4.3):
+  axios@1.18.0(debug@4.4.3):
     dependencies:
       follow-redirects: 1.16.0(debug@4.4.3)
-      form-data: 4.0.5
+      form-data: 4.0.6
+      https-proxy-agent: 5.0.1
       proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
+      - supports-color
 
   babel-loader@10.1.1(@babel/core@7.29.0)(@rspack/core@1.7.11)(webpack@5.106.2):
     dependencies:
@@ -6464,7 +6484,7 @@ snapshots:
 
   es-module-lexer@2.1.0: {}
 
-  es-object-atoms@1.1.1:
+  es-object-atoms@1.1.2:
     dependencies:
       es-errors: 1.3.0
 
@@ -6473,7 +6493,7 @@ snapshots:
       es-errors: 1.3.0
       get-intrinsic: 1.3.0
       has-tostringtag: 1.0.2
-      hasown: 2.0.3
+      hasown: 2.0.4
 
   esbuild@0.27.7:
     optionalDependencies:
@@ -6610,11 +6630,11 @@ snapshots:
 
   events@3.3.0: {}
 
-  eventsource-parser@3.0.8: {}
+  eventsource-parser@3.1.0: {}
 
   eventsource@4.1.0:
     dependencies:
-      eventsource-parser: 3.0.8
+      eventsource-parser: 3.1.0
 
   exit-hook@4.0.0: {}
 
@@ -6741,12 +6761,12 @@ snapshots:
     optionalDependencies:
       debug: 4.4.3
 
-  form-data@4.0.5:
+  form-data@4.0.6:
     dependencies:
       asynckit: 0.4.0
       combined-stream: 1.0.8
       es-set-tostringtag: 2.1.0
-      hasown: 2.0.3
+      hasown: 2.0.4
       mime-types: 2.1.35
 
   forwarded@0.2.0: {}
@@ -6767,18 +6787,18 @@ snapshots:
       call-bind-apply-helpers: 1.0.2
       es-define-property: 1.0.1
       es-errors: 1.3.0
-      es-object-atoms: 1.1.1
+      es-object-atoms: 1.1.2
       function-bind: 1.1.2
       get-proto: 1.0.1
       gopd: 1.2.0
       has-symbols: 1.1.0
-      hasown: 2.0.3
+      hasown: 2.0.4
       math-intrinsics: 1.1.0
 
   get-proto@1.0.1:
     dependencies:
       dunder-proto: 1.0.1
-      es-object-atoms: 1.1.1
+      es-object-atoms: 1.1.2
 
   git-up@7.0.0:
     dependencies:
@@ -6840,6 +6860,10 @@ snapshots:
       has-symbols: 1.1.0
 
   hasown@2.0.3:
+    dependencies:
+      function-bind: 1.1.2
+
+  hasown@2.0.4:
     dependencies:
       function-bind: 1.1.2
 
@@ -6931,6 +6955,13 @@ snapshots:
       requires-port: 1.0.0
     transitivePeerDependencies:
       - debug
+
+  https-proxy-agent@5.0.1:
+    dependencies:
+      agent-base: 6.0.2
+      debug: 4.4.3
+    transitivePeerDependencies:
+      - supports-color
 
   https-proxy-agent@7.0.6:
     dependencies:
@@ -7984,7 +8015,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite-plugin-zephyr@1.0.2(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)):
+  vite-plugin-zephyr@1.1.1(@module-federation/vite@1.9.3(rollup@4.60.2))(rollup@4.60.2)(vite@7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)):
     dependencies:
       acorn: 8.16.0
       acorn-walk: 8.3.5
@@ -7992,7 +8023,7 @@ snapshots:
       rollup: 4.60.2
       tslib: 2.8.1
       vite: 7.3.2(@types/node@25.6.0)(jiti@2.6.1)(terser@5.46.2)
-      zephyr-agent: 1.0.2
+      zephyr-agent: 1.1.1
     optionalDependencies:
       '@module-federation/vite': 1.9.3(rollup@4.60.2)
     transitivePeerDependencies:
@@ -8225,11 +8256,11 @@ snapshots:
 
   yocto-queue@0.1.0: {}
 
-  zephyr-agent@1.0.2:
+  zephyr-agent@1.1.1:
     dependencies:
       '@toon-format/toon': 0.9.0
-      axios: 1.15.2(debug@4.4.3)
-      axios-retry: 4.5.0(axios@1.15.2(debug@4.4.3))
+      axios: 1.18.0(debug@4.4.3)
+      axios-retry: 4.5.0(axios@1.18.0(debug@4.4.3))
       debug: 4.4.3
       eventsource: 4.1.0
       git-url-parse: 15.0.0
@@ -8240,39 +8271,39 @@ snapshots:
       open: 10.2.0
       proper-lockfile: 4.1.2
       tslib: 2.8.1
-      zephyr-edge-contract: 1.0.2
+      zephyr-edge-contract: 1.1.1
     transitivePeerDependencies:
       - supports-color
 
-  zephyr-edge-contract@1.0.2:
+  zephyr-edge-contract@1.1.1:
     dependencies:
       tslib: 2.8.1
 
-  zephyr-rspack-plugin@1.0.2(@rspack/core@1.7.11)(webpack@5.106.2):
+  zephyr-rspack-plugin@1.1.1(@rspack/core@1.7.11)(webpack@5.106.2):
     dependencies:
       '@rspack/core': 1.7.11
       tslib: 2.8.1
-      zephyr-agent: 1.0.2
-      zephyr-xpack-internal: 1.0.2(webpack@5.106.2)
+      zephyr-agent: 1.1.1
+      zephyr-xpack-internal: 1.1.1(webpack@5.106.2)
     transitivePeerDependencies:
       - supports-color
       - webpack
 
-  zephyr-webpack-plugin@1.0.2(webpack@5.106.2):
+  zephyr-webpack-plugin@1.1.1(webpack@5.106.2):
     dependencies:
       tslib: 2.8.1
       webpack: 5.106.2(webpack-cli@6.0.1)
-      zephyr-agent: 1.0.2
-      zephyr-xpack-internal: 1.0.2(webpack@5.106.2)
+      zephyr-agent: 1.1.1
+      zephyr-xpack-internal: 1.1.1(webpack@5.106.2)
     transitivePeerDependencies:
       - supports-color
 
-  zephyr-xpack-internal@1.0.2(webpack@5.106.2):
+  zephyr-xpack-internal@1.1.1(webpack@5.106.2):
     dependencies:
       '@module-federation/automatic-vendor-federation': 1.2.1(webpack@5.106.2)
       tslib: 2.8.1
-      zephyr-agent: 1.0.2
-      zephyr-edge-contract: 1.0.2
+      zephyr-agent: 1.1.1
+      zephyr-edge-contract: 1.1.1
     transitivePeerDependencies:
       - supports-color
       - webpack
